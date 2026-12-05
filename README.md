@@ -31,7 +31,7 @@ const shei = {
 
 ### ✦ Currently building
 
-<img src="assets/building.png" alt="Recipe Direct: an iPhone app that sends Fujifilm film recipes straight to my X100VI. My AI assistant: I brain-dump, it files everything into Notion and my calendar. Learning AI: bite-size, interactive lessons on how AI actually works." width="100%">
+<a href="#-currently-building"><img src="assets/building.png" alt="Recipe Direct: an iPhone app that sends Fujifilm film recipes straight to my X100VI. My AI assistant: I brain-dump, it files everything into Notion and my calendar. Learning AI: bite-size, interactive lessons on how AI actually works." width="100%"></a>
 
 ### ✦ My toolkit
 
